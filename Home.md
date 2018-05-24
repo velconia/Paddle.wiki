@@ -1,0 +1,11 @@
+# minqiyang
+- Build paddle from source following the instruction
+  - Issue
+    - https://github.com/PaddlePaddle/Paddle/issues/10833
+  - PR1
+    - https://github.com/PaddlePaddle/Paddle/pull/10835
+- Make the pserver receive interrupt signal
+  - Issue
+    - https://github.com/PaddlePaddle/Paddle/issues/10903
+  - PR
+    - https://github.com/PaddlePaddle/Paddle/pull/10905
